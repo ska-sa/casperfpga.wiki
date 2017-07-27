@@ -4,4 +4,3 @@ Un/Fortunately the wiki is currently **under construction**, but will hopefully 
 
 ## Until then ##
 
-* As you were: `skarab_020302 = casperfpga.CasperFpga('skarab020302')`
