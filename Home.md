@@ -2,10 +2,11 @@
 
 `casperfpga` is a python library used to interact and interface with [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware). Functionality includes being able to reconfigure firmware, as well as read and write registers across the various communication interfaces.
 
-This README will outline, and make reference to, the following:
+This wiki builds on the following points mentioned in the README, and expands on the methods and utilities exposed to the end user:
 1. Installation
 2. Usage
    1. [Getting Started](https://casper.berkeley.edu/wiki/Tutorials)
+   2. Methods and Utilities
 3. Contributing
 
 ### NOTE to existing casperfpga users: ###
@@ -64,6 +65,9 @@ user@some-server:~/home/user/casperfpga$ sudo python setup.py install
 Given the user has admin privileges on the server, executing the steps above will install casperfpga for all users on this server.
 
 ## 2. Usage ##
+
+### Getting Started: ###
+
 [This tutorial](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB) serves as a guide to the entire process of:
 * Creating an FPGA design in Simulink using the CASPER and Xilinx Blocksets
 * Building the design using the toolflow, and lastly
@@ -80,7 +84,7 @@ fpga.upload_to_ram_and_program('your_file.fpg')
 ```
 
 
-### Methods and Utilities ###
+### Methods and Utilities: ###
 The following methods are part of the SKARAB transport layer, and are common to both ROACH/2 and SKARAB unless otherwise specified:
 
 #### connect(timeout=None) ####
