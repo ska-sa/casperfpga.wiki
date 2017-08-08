@@ -1,5 +1,3 @@
-# casperfpga #
-
 `casperfpga` is a python library used to interact and interface with [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware). Functionality includes being able to reconfigure firmware, as well as read and write registers across the various communication interfaces.
 
 This wiki builds on the following points mentioned in the README, and expands on the methods and utilities exposed to the end user:
