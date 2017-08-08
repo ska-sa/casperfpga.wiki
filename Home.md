@@ -76,7 +76,7 @@ fpga.upload_to_ram_and_program('your_file.fpg')
 ```
 
 ### Methods and Utilities: ###
-[The methods described here]() are part of the `casperfpga` transport layer, and are common to [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware) unless otherwise specified. The descriptions below aim to clarify implementation of commonly-used methods, and assumes the following:
+[The methods described here](https://github.com/ska-sa/casperfpga/wiki/API-Documentation) are part of the `casperfpga` transport layer, and are common to [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware) unless otherwise specified. The descriptions below aim to clarify implementation of commonly-used methods, and assumes the following:
 1. You are working on a machine that has casperfpga and its associated requirements installed
 2. You are working on a machine that supports an interactive python (ipython) session
 3. You are in an ipython session and have imported casperfpga, as described above
