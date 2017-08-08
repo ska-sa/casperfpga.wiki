@@ -1,5 +1,3 @@
-# API Documentation #
-
 The following aims to outline the methods described in the transport layer of `casperfpga`. These methods are common to all [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware), unless otherwise stated.
 
 ```python
