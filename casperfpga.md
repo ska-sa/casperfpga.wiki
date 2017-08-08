@@ -33,7 +33,7 @@ INFO:casperfpga.transport_katcp:roach020203: port(7147) created and connected.
 DEBUG:root:casperfpga.casperfpga:roach020203: now a CasperFpga
 ```
 
-## 1. Installation ##
+## Installation ##
 There are a number of prerequisites required for the casperfpga package.
 
 ```shell
@@ -59,7 +59,7 @@ $ ipython
 In [1]: import casperfpga
 ```
 
-## 2. Usage ##
+## Usage ##
 
 ### Getting Started: ###
 [This tutorial](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB) serves as a guide to the entire process of:
@@ -105,7 +105,7 @@ fpga = casperfpga.CasperFpga('skarab_host or roach_name')
 fpga.upload_to_ram_and_program('your_file.fpg')
 ```
 
-## 3. Contributing ##
+## Contributing ##
 
 Fork this repo, add your changes and issue a pull request.
 
