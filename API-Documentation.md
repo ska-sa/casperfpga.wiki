@@ -10,8 +10,10 @@ The following aims to outline the methods described in the transport layer of `c
 * []()
 * []()
 * []()
-#### connect ####
-**connect(timeout=None)
+
+#### connect(timeout=None) ####
+**connect(timeout=None)**
+
 Establish a connection to the KATCP server on the device.
 - *param timeout:* How many seconds to wait after making request. Best practice to use default value.
 - *return:* None
