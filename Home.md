@@ -47,20 +47,25 @@ $ git clone https://github.com/ska-sa/casperfpga.git
 $ cd casperfpga
 $ sudo python setup.py install
 [sudo] password for user:
+*
 ```
 
 To check that casperfpga has been installed correctly open an ipython session and import casperfpga.
 ```shell
 $ ipython
+*
 ```
 ```python
 In [1]: import casperfpga
+*
 ```
+
+If you receive any errors after this please feel free to contact anyone on the [CASPER Mailing List](mailto:casper@lists.berkeley.edu), or check the [Mailing List Archive](http://www.mail-archive.com/casper@lists.berkeley.edu/) to see if your issue has been resolved already.
 
 ## Usage ##
 
 ### Getting Started: ###
-[This tutorial](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB) serves as a guide to the entire process of:
+The introductory tutorials for [ROACH](https://casper.berkeley.edu/wiki/Introduction_to_Simulink), [ROACH2](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_ROACH2) and [SKARAB](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB) serve as a guide to the entire process of:
 * Creating an FPGA design in Simulink using the CASPER and Xilinx Blocksets
 * Building the design using the toolflow, and lastly
 * Reconfiguring your SKARAB board with the generated .fpg file
@@ -79,28 +84,27 @@ fpga.upload_to_ram_and_program('your_file.fpg')
 2. You are working on a machine that supports an interactive python (ipython) session
 3. You are in an ipython session and have imported casperfpga, as described above
 
-#### Commonly-used method 1 ####
+#### Instantiating your casperfpga object: casperfpga.CasperFpga() ####
 
 ```python
-import casperfpga
-fpga = casperfpga.CasperFpga('skarab_host or roach_name')
-fpga.upload_to_ram_and_program('your_file.fpg')
+In [1]: import casperfpga
+In [2]: fpga = casperfpga.CasperFpga('skarab_host or roach_name')
+*
 ```
 
-#### Commonly-used method 2 ####
+#### Reconfiguring firmware with .fpg files: fpga.upload_to_ram_and_program() ####
 
 ```python
-import casperfpga
-fpga = casperfpga.CasperFpga('skarab_host or roach_name')
-fpga.upload_to_ram_and_program('your_file.fpg')
+In [3]: filename = 'your_file.fpg'
+In [4]: fpga.upload_to_ram_and_program(filename)
+*
 ```
 
-#### Commonly-used method 3 ####
+#### Estimating the FPGA's clock speed: fpga.estimate_clock_speed() ####
 
 ```python
-import casperfpga
-fpga = casperfpga.CasperFpga('skarab_host or roach_name')
-fpga.upload_to_ram_and_program('your_file.fpg')
+In [5]: fpga.estimate_clock_speed()
+*
 ```
 
 ## Contributing ##
