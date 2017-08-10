@@ -20,19 +20,19 @@ In [2]: fpga = casperfpga.CasperFpga('hostname')
 
 ### The old way ###
 ```python
-In [1]: fpga.est_brd_clk()
+In [3]: fpga.est_brd_clk()
 ```
 
 ### The new way ###
 ```python
-In [1]: fpga.estimate_board_clock()
+In [3]: fpga.estimate_board_clock()
 ```
 
 ## 3. Reconfiguring your board's firmware ##
 
 ### The old way ###
 ```python
-In [1]: fpga.progdev('hostname')
+In [4]: fpga.progdev('design_file.bof')
 ```
 
 ### The new way ###
@@ -42,8 +42,19 @@ In [1]: fpga.progdev('hostname')
 3. git_info.tab
 
 ```python
-In [1]: filename = 'your_design.fpg'
-In [2]: fpga.upload_to_ram_and_program(filename)
+In [4]: fpga.upload_to_ram_and_program('design_file.fpg')
 ```
 
 This is not to say `progdev` has been deprecated... but it has.
+
+## 3. Accessing 10GbE core(s) and snapshot blocks ##
+
+### The old way ###
+
+`corr` users will be familiar with
+1. Being able to manually configure a 10GbE Core with a name, MAC, IP, port, etc
+2. `tap_start` to program a 10GbE device and start the TAP driver
+3. `snapshot_get` 
+
+
+### The new way ###
