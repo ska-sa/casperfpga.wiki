@@ -230,9 +230,9 @@ Get devices using container type.
 ## get_system_information ##
 **get_system_information(filename=None, fpg_info=None)**
 
-Get information about the design running on the FPGA.
+Get information about the design running on the FPGA. Then populate the dictionary of devices on the bus that can be accessed via [listdev](#listdev).
 
-If filename is given, get it from the input file; otherwise query the host via KATCP
+If filename is given, get it from the input file; otherwise query the host via KATCP.
 - *param filename:* Of input fpg file to be analysed
 - *param fpg_info:* A tuple containing device_info and coreinfo dictionairies
 - *return:* None, the information is populated in the class
