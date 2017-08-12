@@ -78,6 +78,10 @@ fpga = casperfpga.CasperFpga('skarab_host or roach_name')
 fpga.upload_to_ram_and_program('your_file.fpg')
 ```
 
+It is also worth noting at this moment that existing ROACH/2 users are familiar with the generated .bof files being stored on the ROACH's Network File System (NFS). This however is **not** the case with SKARAB, where an fpg file is stored on and programmed/uploaded from the **client-side**. 
+
+This in turn means that if you connect to a board and want to find out what registers are available to you, you would need the fpg file that was written to it in order to [parse](https://github.com/ska-sa/casperfpga/wiki/API-Documentation#get_system_information) the information again (and access via [fpga.listdev()](https://github.com/ska-sa/casperfpga/wiki/API-Documentation#listdev)). This is because the Register-Memory Mapping is not stored on the SKARAB, and is kept local to the ipython session in which it was last programmed/reconfigured.
+
 ### Methods and Utilities: ###
 [The methods described here](https://github.com/ska-sa/casperfpga/wiki/API-Documentation) are part of the `casperfpga` transport layer, and are common to [**CASPER** Hardware](https://casper.berkeley.edu/wiki/Hardware) unless otherwise specified. The descriptions below aim to clarify implementation of commonly-used methods, and assumes the following:
 1. You are working on a machine that has casperfpga and its associated requirements installed
@@ -93,6 +97,8 @@ In [2]: fpga = casperfpga.CasperFpga('skarab_host or roach_name')
 ```
 
 #### Reconfiguring firmware with .fpg files: fpga.upload_to_ram_and_program() ####
+
+In the case of reconfiguring SKARAB firmware, ensure that the fpg file is in the on the machine/server that is connected to your SKARAB.
 
 ```python
 In [3]: filename = 'your_file.fpg'
