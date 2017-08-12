@@ -17,7 +17,7 @@ In [2]: skarab = casperfpga.SkarabFpga('skarab010103')
 In [3]: roach = casperfpga.katcp_fpga.KatcpFpga('roach020203')
 ```
 
-As of commit [`4adffc0`](https://github.com/ska-sa/casperfpga/commit/4adffc0994c56c38dafe6a395d3ed94e8e9477cc) the method of isntantiating a ROACH or SKARAB was altered to be done intelligently. `casperfpga` automatically works out whether the parameter given in its instantiation is a SKARAB or ROACH board.
+As of commit [`4adffc0`](https://github.com/ska-sa/casperfpga/commit/4adffc0994c56c38dafe6a395d3ed94e8e9477cc) the method of instantiating a ROACH or SKARAB was altered to be done intelligently. `casperfpga` automatically works out whether the parameter given in its instantiation is a SKARAB or ROACH board.
 
 ```python
 In [1]: import casperfpga
